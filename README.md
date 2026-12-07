@@ -1,4 +1,4 @@
-# icehrm-software
+# IceHRM Recruitment API – Documentation Enhancement Project
 
 ## Project overview
 
