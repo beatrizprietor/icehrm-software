@@ -59,4 +59,44 @@ The project does not cover the entire IceHRM API or involve the development of n
 | Deliverable | Description |
 |---|---|
 | Documentation audit | Identification of gaps in the existing documentation |
-| Information architecture | Logical organisation
+| Information architecture | Logical organisation of documentation topics |
+| GitHub Wiki | 10 documentation topics |
+| Concept documentation | Explanation of API concepts and functionality |
+| Task documentation | Step-by-step instructions for common operations |
+| Reference documentation | Structured technical information |
+| Visual documentation | Screenshots and diagrams |
+| OpenAPI specification | Documentation of two recruitment endpoints using Swagger |
+
+## Tools and technologies
+
+- GitHub and GitHub Wiki
+- Markdown
+- OpenAPI Specification
+- YAML
+- Swagger Editor and Swagger UI
+- Postman
+
+## Original documentation
+
+This project is based on the existing official IceHRM documentation:
+
+- [IceHRM API Documentation](https://icehrm.com/docs/api-docs/)
+- [IceHRM Recruitment API](https://icehrm.com/docs/api-docs/recruitment/)
+- [IceHRM Authentication API](https://icehrm.com/docs/api-docs/authentication/)
+
+## Project status
+
+🚧 Work in progress
+
+## Disclaimer
+
+This is an independent academic project and is not affiliated with or endorsed by IceHRM.
+
+The documentation is intended for educational purposes. Where technical information cannot be verified against official sources, illustrative examples will be clearly identified as such.
+
+## Author
+
+**Beatriz Prieto Rodrigues**
+
+TCLoc Master's programme – Technical Communication and Localization  
+University of Strasbourg
