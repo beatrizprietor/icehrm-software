@@ -1,0 +1,104 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 460 330"
+     width="690" height="495"
+     font-family="Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="460" height="330" fill="#ffffff"/>
+
+  <!-- IceHRM Recruitment API -->
+  <rect x="95" y="15" width="270" height="55" rx="7"
+        fill="#eff6ff" stroke="#2563eb"/>
+
+  <text x="230" y="38" font-size="16" font-weight="600"
+        fill="#1e293b" text-anchor="middle">
+    IceHRM Recruitment API
+  </text>
+
+  <text x="230" y="54" font-size="11"
+        fill="#334155" text-anchor="middle">
+    Recruitment resources
+  </text>
+
+  <!-- Main resource connections -->
+  <path d="M230 70 V92 H105 V115 M230 92 H335 V115"
+        stroke="#64748b" stroke-width="1.5" fill="none"/>
+
+  <!-- Jobs resource -->
+  <rect x="20" y="115" width="170" height="65" rx="7"
+        fill="#f1f5f9" stroke="#64748b"/>
+
+  <text x="105" y="140" font-size="15" font-weight="600"
+        fill="#1e293b" text-anchor="middle">
+    Jobs
+  </text>
+
+  <text x="105" y="157" font-size="11"
+        fill="#334155" text-anchor="middle">
+    Active job postings
+  </text>
+
+  <text x="105" y="170" font-size="11"
+        fill="#334155" text-anchor="middle">
+    and job details
+  </text>
+
+  <!-- Candidates resource -->
+  <rect x="250" y="115" width="170" height="65" rx="7"
+        fill="#f1f5f9" stroke="#64748b"/>
+
+  <text x="335" y="140" font-size="15" font-weight="600"
+        fill="#1e293b" text-anchor="middle">
+    Candidates
+  </text>
+
+  <text x="335" y="159" font-size="11"
+        fill="#334155" text-anchor="middle">
+    Individual candidate records
+  </text>
+
+  <!-- Associated resource connections -->
+  <path d="M335 180 V220 H245 V245 M335 220 H390 V245"
+        stroke="#0d9488" stroke-width="1.5" fill="none"/>
+
+  <text x="327" y="209" font-size="11"
+        fill="#0d9488" text-anchor="end">
+    Associated resources
+  </text>
+
+  <!-- Notes resource -->
+  <rect x="180" y="245" width="130" height="55" rx="7"
+        fill="#f0fdfa" stroke="#0d9488"/>
+
+  <text x="245" y="268" font-size="14" font-weight="600"
+        fill="#1e293b" text-anchor="middle">
+    Notes
+  </text>
+
+  <text x="245" y="284" font-size="10"
+        fill="#334155" text-anchor="middle">
+    Candidate notes
+  </text>
+
+  <!-- Interviews resource -->
+  <rect x="325" y="245" width="130" height="55" rx="7"
+        fill="#f0fdfa" stroke="#0d9488"/>
+
+  <text x="390" y="268" font-size="14" font-weight="600"
+        fill="#1e293b" text-anchor="middle">
+    Interviews
+  </text>
+
+  <text x="390" y="284" font-size="10"
+        fill="#334155" text-anchor="middle">
+    Candidate interviews
+  </text>
+
+  <!-- Diagram description -->
+  <text x="230" y="320" font-size="10"
+        fill="#64748b" text-anchor="middle">
+    Conceptual resource model
+  </text>
+
+</svg>
