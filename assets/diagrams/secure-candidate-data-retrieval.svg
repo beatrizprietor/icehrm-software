@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="440" viewBox="0 0 640 440" font-family="Arial, sans-serif">
+
+  <rect width="640" height="440" fill="#ffffff"/>
+
+  <text x="320" y="30" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e293b">Secure candidate data retrieval</text>
+
+  <rect x="150" y="50" width="340" height="55" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+
+  <text x="320" y="73" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Authorized internal application</text>
+  <text x="320" y="91" text-anchor="middle" font-size="12" fill="#64748b">Recruitment dashboard</text>
+
+  <path d="M320 105 V155" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M315 149 L320 157 L325 149" fill="#64748b"/>
+
+  <text x="335" y="123" font-size="12" fill="#1e293b">GET /candidate/201</text>
+  <text x="335" y="139" font-size="11" fill="#64748b">HTTPS + Bearer token</text>
+
+  <rect x="150" y="159" width="340" height="50" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+
+  <text x="320" y="189" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">IceHRM Recruitment API</text>
+
+  <path d="M320 209 V244" stroke="#64748b" stroke-width="1.5"/>
+  <path d="M315 238 L320 246 L325 238" fill="#64748b"/>
+
+  <text x="335" y="231" font-size="12" fill="#64748b">200 OK</text>
+
+  <rect x="150" y="248" width="340" height="50" rx="8" fill="#f1f5f9" stroke="#64748b"/>
+
+  <text x="320" y="270" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">Candidate record</text>
+  <text x="320" y="287" text-anchor="middle" font-size="12" fill="#64748b">Process only necessary information</text>
+
+  <path d="M320 298 V321 H170 V340 M320 321 H470 V340" stroke="#64748b" stroke-width="1.5" fill="none"/>
+
+  <rect x="35" y="340" width="270" height="60" rx="8" fill="#f0fdfa" stroke="#0d9488"/>
+
+  <text x="170" y="363" text-anchor="middle" font-size="14" font-weight="bold" fill="#0d9488">Authorized HR users</text>
+  <text x="170" y="382" text-anchor="middle" font-size="12" fill="#1e293b">Restricted access</text>
+
+  <rect x="335" y="340" width="270" height="60" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-dasharray="5 3"/>
+
+  <text x="470" y="363" text-anchor="middle" font-size="14" font-weight="bold" fill="#64748b">Public applications</text>
+  <text x="470" y="382" text-anchor="middle" font-size="12" fill="#64748b">Do not expose candidate records</text>
+
+  <text x="320" y="426" text-anchor="middle" font-size="11" fill="#64748b">Recommended integration design — illustrative workflow</text>
+
+</svg>
