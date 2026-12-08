@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="410" viewBox="0 0 640 410" font-family="Arial, sans-serif">
+
+  <rect width="640" height="410" fill="#ffffff"/>
+
+  <text x="320" y="30" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e293b">Active job retrieval workflow</text>
+
+  <rect x="160" y="49" width="320" height="56" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="320" y="73" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">External application</text>
+  <text x="320" y="91" text-anchor="middle" font-size="12" fill="#64748b">Career website or recruitment dashboard</text>
+
+  <path d="M320 105 V149" stroke="#64748b" stroke-width="1.6"/>
+  <path d="M315 143 L320 151 L325 143" fill="#64748b"/>
+
+  <text x="335" y="125" font-size="12" fill="#1e293b">GET /jobs</text>
+  <text x="335" y="140" font-size="11" fill="#64748b">Bearer token</text>
+
+  <rect x="160" y="153" width="320" height="52" rx="8" fill="#eff6ff" stroke="#2563eb" stroke-width="1.5"/>
+  <text x="320" y="184" text-anchor="middle" font-size="15" font-weight="bold" fill="#1e293b">IceHRM Recruitment API</text>
+
+  <path d="M320 205 V222 H170 V240 M320 222 H470 V240" stroke="#64748b" fill="none" stroke-width="1.5"/>
+
+  <rect x="50" y="240" width="240" height="58" rx="8" fill="#f0fdfa" stroke="#0d9488"/>
+  <text x="170" y="263" text-anchor="middle" font-size="14" font-weight="bold" fill="#0d9488">Active job positions</text>
+  <text x="170" y="282" text-anchor="middle" font-size="12" fill="#1e293b">Included in the result</text>
+
+  <rect x="350" y="240" width="240" height="58" rx="8" fill="#f1f5f9" stroke="#64748b"/>
+  <text x="470" y="263" text-anchor="middle" font-size="14" font-weight="bold" fill="#64748b">Inactive job positions</text>
+  <text x="470" y="282" text-anchor="middle" font-size="12" fill="#64748b">Not included</text>
+
+  <path d="M170 298 V322 H320 V340" fill="none" stroke="#0d9488" stroke-width="1.5"/>
+  <path d="M315 334 L320 342 L325 334" fill="#0d9488"/>
+
+  <rect x="160" y="342" width="320" height="52" rx="8" fill="#f0fdfa" stroke="#0d9488" stroke-width="1.5"/>
+  <text x="320" y="363" text-anchor="middle" font-size="15" font-weight="bold" fill="#0d9488">200 OK</text>
+  <text x="320" y="382" text-anchor="middle" font-size="12" fill="#1e293b">Active job records returned to the application</text>
+
+</svg>
