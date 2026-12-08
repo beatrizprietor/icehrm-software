@@ -74,7 +74,6 @@ The project does not cover the entire IceHRM API or involve the development of n
 - OpenAPI Specification
 - YAML
 - Swagger Editor and Swagger UI
-- Postman
 
 ## Original documentation
 
