@@ -1,0 +1,122 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 560 480"
+     width="700" height="600"
+     font-family="Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="560" height="480" fill="#ffffff"/>
+
+  <!-- Title -->
+  <text x="280" y="25" font-size="18"
+        font-weight="600" text-anchor="middle"
+        fill="#1e293b">
+    HTTP Request and Response Anatomy
+  </text>
+
+  <!-- HTTP request -->
+  <rect x="30" y="45" width="500" height="154"
+        rx="7" fill="#eff6ff" stroke="#2563eb"/>
+
+  <text x="48" y="68" font-size="14"
+        font-weight="600" fill="#2563eb">
+    HTTP Request
+  </text>
+
+  <text x="48" y="91" font-size="11"
+        fill="#64748b">
+    Request line
+  </text>
+
+  <text x="48" y="108" font-size="13"
+        font-family="monospace" fill="#1e293b">
+    GET /api/v1/jobs HTTP/1.1
+  </text>
+
+  <line x1="48" x2="512" y1="118" y2="118"
+        stroke="#bfdbfe"/>
+
+  <text x="48" y="134" font-size="11"
+        fill="#64748b">
+    Request headers
+  </text>
+
+  <text x="48" y="151" font-size="12"
+        font-family="monospace" fill="#1e293b">
+    Host: hr.example.com
+  </text>
+
+  <text x="48" y="167" font-size="12"
+        font-family="monospace" fill="#1e293b">
+    Authorization: Bearer YOUR_ACCESS_TOKEN
+  </text>
+
+  <text x="48" y="183" font-size="12"
+        font-family="monospace" fill="#1e293b">
+    Content-Type: application/json
+  </text>
+
+  <!-- Request arrow -->
+  <path d="M280 199 V229 M274 221 L280 229 L286 221"
+        stroke="#2563eb" stroke-width="1.5"
+        fill="none"/>
+
+  <!-- IceHRM API -->
+  <rect x="150" y="230" width="260" height="40"
+        rx="7" fill="#f1f5f9" stroke="#64748b"/>
+
+  <text x="280" y="255" font-size="14"
+        font-weight="600" fill="#1e293b"
+        text-anchor="middle">
+    IceHRM Recruitment API
+  </text>
+
+  <!-- Response arrow -->
+  <path d="M280 270 V300 M274 292 L280 300 L286 292"
+        stroke="#0d9488" stroke-width="1.5"
+        fill="none"/>
+
+  <!-- HTTP response -->
+  <rect x="30" y="301" width="500" height="150"
+        rx="7" fill="#f0fdfa" stroke="#0d9488"/>
+
+  <text x="48" y="324" font-size="14"
+        font-weight="600" fill="#0d9488">
+    HTTP Response
+  </text>
+
+  <text x="48" y="343" font-size="11"
+        fill="#64748b">
+    Status line
+  </text>
+
+  <text x="48" y="360" font-size="13"
+        font-family="monospace" fill="#1e293b">
+    HTTP/1.1 200 OK
+  </text>
+
+  <text x="48" y="378" font-size="12"
+        font-family="monospace" fill="#1e293b">
+    Content-Type: application/json
+  </text>
+
+  <line x1="48" x2="512" y1="387" y2="387"
+        stroke="#99f6e4"/>
+
+  <text x="48" y="403" font-size="11"
+        fill="#64748b">
+    Response body (JSON)
+  </text>
+
+  <text x="48" y="424" font-size="12"
+        font-family="monospace" fill="#1e293b">
+    {"status": "SUCCESS", "data": []}
+  </text>
+
+  <!-- Disclaimer -->
+  <text x="280" y="470" font-size="10"
+        text-anchor="middle" fill="#64748b">
+    Illustrative exchange — not a recorded API response.
+  </text>
+
+</svg>
