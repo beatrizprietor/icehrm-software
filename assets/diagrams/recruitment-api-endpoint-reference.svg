@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="390" viewBox="0 0 680 390" font-family="Arial, sans-serif">
+
+  <rect width="680" height="390" fill="#ffffff"/>
+
+  <text x="340" y="30" text-anchor="middle" font-size="20" font-weight="bold" fill="#1e293b">Recruitment API endpoint reference</text>
+
+  <rect x="190" y="50" width="300" height="48" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="340" y="79" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">IceHRM Recruitment API</text>
+
+  <path d="M340 98 V120 H170 V142 M340 120 H510 V142" stroke="#64748b" stroke-width="1.5" fill="none"/>
+
+  <rect x="20" y="142" width="300" height="44" rx="7" fill="#eff6ff" stroke="#2563eb"/>
+  <text x="170" y="169" text-anchor="middle" font-size="15" font-weight="bold" fill="#2563eb">Job resources</text>
+
+  <rect x="360" y="142" width="300" height="44" rx="7" fill="#f0fdfa" stroke="#0d9488"/>
+  <text x="510" y="169" text-anchor="middle" font-size="15" font-weight="bold" fill="#0d9488">Candidate resources</text>
+
+  <!-- Active jobs -->
+
+  <rect x="20" y="200" width="300" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <rect x="30" y="209" width="37" height="24" rx="4" fill="#dcfce7"/>
+  <text x="48" y="225" text-anchor="middle" font-size="11" font-weight="bold" fill="#15803d">GET</text>
+  <text x="76" y="217" font-size="12" font-weight="bold" fill="#1e293b">/jobs</text>
+  <text x="76" y="233" font-size="11" fill="#64748b">List active jobs</text>
+
+  <!-- Job details -->
+
+  <rect x="20" y="250" width="300" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <rect x="30" y="259" width="37" height="24" rx="4" fill="#dcfce7"/>
+  <text x="48" y="275" text-anchor="middle" font-size="11" font-weight="bold" fill="#15803d">GET</text>
+  <text x="76" y="267" font-size="12" font-weight="bold" fill="#1e293b">/job/{id}</text>
+  <text x="76" y="283" font-size="11" fill="#64748b">Retrieve job details</text>
+
+  <!-- Candidate record -->
+
+  <rect x="360" y="200" width="300" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <rect x="370" y="209" width="37" height="24" rx="4" fill="#dcfce7"/>
+  <text x="388" y="225" text-anchor="middle" font-size="11" font-weight="bold" fill="#15803d">GET</text>
+  <text x="416" y="217" font-size="12" font-weight="bold" fill="#1e293b">/candidate/{id}</text>
+  <text x="416" y="233" font-size="11" fill="#64748b">Retrieve candidate record</text>
+
+  <!-- Candidate interviews -->
+
+  <rect x="360" y="250" width="300" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <rect x="370" y="259" width="37" height="24" rx="4" fill="#dcfce7"/>
+  <text x="388" y="275" text-anchor="middle" font-size="11" font-weight="bold" fill="#15803d">GET</text>
+  <text x="416" y="267" font-size="12" font-weight="bold" fill="#1e293b">/candidate/{id}/interviews</text>
+  <text x="416" y="283" font-size="11" fill="#64748b">Retrieve candidate interviews</text>
+
+  <!-- Candidate notes -->
+
+  <rect x="360" y="300" width="300" height="44" rx="6" fill="#f1f5f9" stroke="#cbd5e1"/>
+  <rect x="370" y="309" width="37" height="24" rx="4" fill="#dcfce7"/>
+  <text x="388" y="325" text-anchor="middle" font-size="11" font-weight="bold" fill="#15803d">GET</text>
+  <text x="416" y="317" font-size="12" font-weight="bold" fill="#1e293b">/candidate/{id}/notes</text>
+  <text x="416" y="333" font-size="11" fill="#64748b">Retrieve candidate notes</text>
+
+  <text x="340" y="374" text-anchor="middle" font-size="11" fill="#64748b">Five documented endpoints · Read-only operations · Bearer authentication</text>
+
+</svg>
