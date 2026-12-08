@@ -1,0 +1,105 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" 
+     viewBox="0 0 340 350" 
+     width="680" height="700"
+     font-family="Arial, sans-serif">
+
+  <!-- Background -->
+  <rect width="340" height="350" fill="#ffffff"/>
+
+  <!-- External application -->
+  <rect x="45" y="12" width="250" height="70" rx="7"
+        fill="#f1f5f9" stroke="#64748b"/>
+
+  <text x="170" y="36" font-size="15" font-weight="600"
+        fill="#1e293b" text-anchor="middle">
+    External application
+  </text>
+
+  <text x="170" y="53" font-size="11"
+        fill="#334155" text-anchor="middle">
+    API client
+  </text>
+
+  <text x="170" y="68" font-size="10"
+        fill="#64748b" text-anchor="middle">
+    e.g. corporate career website
+  </text>
+
+  <!-- Request arrow -->
+  <path d="M75 82 V260"
+        stroke="#2563eb" stroke-width="2" fill="none"/>
+
+  <path d="M69 251 L75 260 L81 251"
+        stroke="#2563eb" stroke-width="2" fill="none"/>
+
+  <!-- Response arrow -->
+  <path d="M265 260 V82"
+        stroke="#0d9488" stroke-width="2" fill="none"/>
+
+  <path d="M259 91 L265 82 L271 91"
+        stroke="#0d9488" stroke-width="2" fill="none"/>
+
+  <!-- Request information -->
+  <rect x="87" y="119" width="77" height="103" rx="5"
+        fill="#eff6ff"/>
+
+  <text x="125" y="137" font-size="10" font-weight="600"
+        fill="#2563eb" text-anchor="middle">
+    1. Request
+  </text>
+
+  <text x="125" y="158" font-size="10" font-weight="500"
+        fill="#1e293b" text-anchor="middle">
+    GET /jobs
+  </text>
+
+  <text x="125" y="179" font-size="9"
+        fill="#334155" text-anchor="middle">
+    Authorization:
+  </text>
+
+  <text x="125" y="193" font-size="9"
+        fill="#334155" text-anchor="middle">
+    Bearer token
+  </text>
+
+  <!-- Response information -->
+  <rect x="176" y="119" width="77" height="103" rx="5"
+        fill="#f0fdfa"/>
+
+  <text x="214" y="137" font-size="10" font-weight="600"
+        fill="#0d9488" text-anchor="middle">
+    2. Response
+  </text>
+
+  <text x="214" y="158" font-size="11" font-weight="500"
+        fill="#1e293b" text-anchor="middle">
+    200 OK
+  </text>
+
+  <text x="214" y="179" font-size="10"
+        fill="#334155" text-anchor="middle">
+    JSON data
+  </text>
+
+  <text x="214" y="193" font-size="9"
+        fill="#334155" text-anchor="middle">
+    Active jobs
+  </text>
+
+  <!-- IceHRM Recruitment API -->
+  <rect x="45" y="260" width="250" height="65" rx="7"
+        fill="#eff6ff" stroke="#2563eb"/>
+
+  <text x="170" y="285" font-size="15" font-weight="600"
+        fill="#1e293b" text-anchor="middle">
+    IceHRM Recruitment API
+  </text>
+
+  <text x="170" y="305" font-size="11"
+        fill="#334155" text-anchor="middle">
+    Processes requests and returns data
+  </text>
+
+</svg>
