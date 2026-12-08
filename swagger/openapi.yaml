@@ -1,0 +1,174 @@
+openapi: 3.0.3
+
+info:
+  title: IceHRM Recruitment API
+  description: |
+    API documentation for retrieving recruitment data from IceHRM.
+
+    This documentation covers two read-only operations:
+    retrieving active job postings and retrieving individual
+    job posting details.
+
+    This is an independent academic documentation project.
+    Resource-specific schemas, identifier types, examples,
+    and error scenarios are illustrative and have not been
+    validated against a live API.
+  version: 1.0.0
+
+servers:
+  - url: https://hr.example.com/api/v1
+    description: Illustrative IceHRM API base URL
+
+tags:
+  - name: Job Postings
+    description: Operations for retrieving recruitment job postings.
+
+paths:
+  /jobs:
+    get:
+      tags:
+        - Job Postings
+      summary: Retrieve active job postings
+      description: |
+        Retrieves active job postings from IceHRM.
+
+        Use this operation to display available job
+        opportunities on an external career website
+        or integrate job postings into another application.
+
+        No request body or query parameters are documented
+        for this operation.
+      operationId: getActiveJobs
+      responses:
+        '200':
+          description: Active job postings retrieved successfully.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/JobListResponse'
+              example:
+                status: SUCCESS
+                data:
+                  - id: 101
+                    title: Technical Writer
+                  - id: 102
+                    title: Software Developer
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+
+  /job/{id}:
+    get:
+      tags:
+        - Job Postings
+      summary: Retrieve job posting details
+      description: |
+        Retrieves detailed information about a specific
+        job posting using its unique identifier.
+
+        Use this operation to display job descriptions
+        and other job-related information in an external
+        application.
+
+        The identifier format and response fields are illustrative.
+      operationId: getJobById
+      parameters:
+        - name: id
+          in: path
+          required: true
+          description: Unique identifier of the job posting.
+          schema:
+            type: integer
+          example: 101
+      responses:
+        '200':
+          description: Job posting details retrieved successfully.
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/JobDetailsResponse'
+              example:
+                status: SUCCESS
+                data:
+                  id: 101
+                  title: Technical Writer
+                  description: Create and maintain software documentation.
+                  status: Active
+        '400':
+          description: Invalid job identifier.
+        '401':
+          $ref: '#/components/responses/Unauthorized'
+        '403':
+          $ref: '#/components/responses/Forbidden'
+        '404':
+          description: Job posting not found.
+
+components:
+  securitySchemes:
+    bearerAuth:
+      type: http
+      scheme: bearer
+      description: |
+        Authenticate API requests using your IceHRM
+        Personal Access Token.
+
+        You can retrieve your token from Personal Details
+        > API Access in your IceHRM account.
+
+        Keep your access token confidential and never
+        include it in public repositories.
+
+  schemas:
+    Job:
+      type: object
+      description: Illustrative representation of a job posting.
+      properties:
+        id:
+          type: integer
+          description: Unique job identifier.
+          example: 101
+        title:
+          type: string
+          description: Title of the job posting.
+          example: Technical Writer
+        description:
+          type: string
+          description: Description of the job responsibilities.
+          example: Create and maintain software documentation.
+        status:
+          type: string
+          description: Current status of the job posting.
+          example: Active
+
+    JobListResponse:
+      type: object
+      description: Illustrative response containing active job postings.
+      properties:
+        status:
+          type: string
+          example: SUCCESS
+        data:
+          type: array
+          items:
+            $ref: '#/components/schemas/Job'
+
+    JobDetailsResponse:
+      type: object
+      description: Illustrative response containing a single job posting.
+      properties:
+        status:
+          type: string
+          example: SUCCESS
+        data:
+          $ref: '#/components/schemas/Job'
+
+  responses:
+    Unauthorized:
+      description: Authentication credentials are missing or invalid.
+
+    Forbidden:
+      description: Access to the requested resource is forbidden.
+
+security:
+  - bearerAuth: []
