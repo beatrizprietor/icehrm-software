@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="365" viewBox="0 0 640 365" font-family="Arial, sans-serif">
+
+  <rect width="640" height="365" fill="#ffffff"/>
+
+  <text x="320" y="30" text-anchor="middle" font-size="19" font-weight="bold" fill="#1e293b">Candidate nested resources</text>
+
+  <rect x="150" y="55" width="340" height="90" rx="8" fill="#eff6ff" stroke="#2563eb"/>
+
+  <text x="320" y="77" text-anchor="middle" font-size="11" fill="#64748b">PARENT RESOURCE</text>
+
+  <text x="320" y="99" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">Candidate 201 — Alex Morgan</text>
+
+  <text x="320" y="125" text-anchor="middle" font-size="14" fill="#2563eb">GET /candidate/201</text>
+
+  <path d="M320 145 V182 H165 V216 M320 182 H475 V216" stroke="#64748b" stroke-width="1.5" fill="none"/>
+
+  <path d="M160 210 L165 218 L170 210 M470 210 L475 218 L480 210" fill="#64748b"/>
+
+  <text x="320" y="173" text-anchor="middle" font-size="11" fill="#64748b">Related resources</text>
+
+  <rect x="20" y="220" width="290" height="100" rx="8" fill="#f0fdfa" stroke="#0d9488"/>
+
+  <text x="165" y="242" text-anchor="middle" font-size="11" fill="#64748b">NESTED RESOURCE</text>
+
+  <text x="165" y="265" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">Interviews</text>
+
+  <text x="165" y="285" text-anchor="middle" font-size="13" fill="#0d9488">GET /candidate/201/interviews</text>
+
+  <text x="165" y="304" text-anchor="middle" font-size="11" fill="#64748b">Scheduled and completed interviews</text>
+
+  <rect x="330" y="220" width="290" height="100" rx="8" fill="#f0fdfa" stroke="#0d9488"/>
+
+  <text x="475" y="242" text-anchor="middle" font-size="11" fill="#64748b">NESTED RESOURCE</text>
+
+  <text x="475" y="265" text-anchor="middle" font-size="16" font-weight="bold" fill="#1e293b">Notes</text>
+
+  <text x="475" y="285" text-anchor="middle" font-size="13" fill="#0d9488">GET /candidate/201/notes</text>
+
+  <text x="475" y="304" text-anchor="middle" font-size="11" fill="#64748b">Recruitment notes and feedback</text>
+
+  <text x="320" y="348" text-anchor="middle" font-size="11" fill="#64748b">Illustrative resource relationship — fictional candidate data</text>
+
+</svg>
